@@ -6,10 +6,10 @@
 </p>
 
 Welcome to the **Linux Notes Repository**, a structured resource designed to help learners and professionals master Linux concepts, commands, and system administration.  
-
----
-
-## 📖 About This Repository  
+  
+---  
+    
+## 📖 About This Repository    
 This repository provides **well-organized** and **concise** Linux notes, covering essential commands, system management, and best practices. Whether you're a **beginner** or an **experienced user**, these notes will serve as a valuable reference.  
 
 <div align="center">
